@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \":*)",
+      "Bash(python3 -c \"import pandas; print\\(''pandas'', pandas.__version__\\)\")",
+      "Bash(python3 -c \"import openpyxl; print\\(''openpyxl ok''\\)\")",
+      "Bash(python3 -c \"import xlrd; print\\(''xlrd ok''\\)\")",
+      "Bash(python3 -c \"import PyPDF2; print\\(''PyPDF2 ok''\\)\")",
+      "Bash(python3 -c \"import fitz; print\\(''fitz ok''\\)\")",
+      "Bash(python3:*)",
+      "Bash(pip3 install:*)",
+      "Bash(pip3 list:*)",
+      "Bash(/Library/Frameworks/Python.framework/Versions/3.12/bin/python3 --version)",
+      "Bash(/Library/Frameworks/Python.framework/Versions/3.12/bin/pip3 list:*)",
+      "Bash(/Library/Frameworks/Python.framework/Versions/3.12/bin/python3 main.py)",
+      "Bash(/Library/Frameworks/Python.framework/Versions/3.12/bin/pip3 install:*)",
+      "Bash(/Library/Frameworks/Python.framework/Versions/3.12/bin/python3:*)",
+      "Bash(ls -la results/*.csv results/*.png)",
+      "Read(//Users/qingzhou/学习/北交所论文/cc_code/**)"
+    ]
+  }
+}
